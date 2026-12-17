@@ -1,0 +1,45 @@
+{
+  "denyRead": ["~/"],
+  "allowRead": [
+    "~/.claude/CLAUDE.md",
+    "~/.config/git",
+    "~/.config/pnpm",
+    "~/.gitconfig",
+    "~/.local/share/mise",
+    "~/.npmrc",
+    "~/akitools",
+    "~/ctf/tool/akitools",
+    "~/.local/state/akitools/cmdsbx/broker.sock",
+    "~/Library/Application Support/go/telemetry/local/upload.token",
+    "/tmp/claude",
+    "/tmp/claude-501"
+  ],
+  "allowWrite": [
+    "/tmp/claude",
+    "/tmp/claude-501"
+  ],
+  "denyWrite": [
+    "~/.config",
+    "~/.local",
+    "/Applications",
+    "/Library",
+    "/opt",
+    "/private/var",
+    "/System",
+    "/usr"
+  ],
+  "allowWriteFinal": [],
+  "denyEnv": [
+    "GITHUB_TOKEN",
+    "GH_TOKEN",
+    "GITHUB_PAT",
+    "NPM_TOKEN",
+    "AWS_ACCESS_KEY_ID",
+    "AWS_SECRET_ACCESS_KEY",
+    "AWS_SESSION_TOKEN",
+    "AWS_SECURITY_TOKEN",
+    "CLOUDSDK_AUTH_ACCESS_TOKEN",
+    "GOOGLE_OAUTH_ACCESS_TOKEN",
+    "GCP_ACCESS_TOKEN"
+  ]
+}

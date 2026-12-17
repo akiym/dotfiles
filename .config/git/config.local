@@ -1,0 +1,8 @@
+[user]
+	name = NAME
+	email = EMAIL
+	signingkey = KEY
+[gpg "ssh"]
+	allowedSignersFile = ~/.ssh/allowed_signers
+[ghq]
+	root = ~/src

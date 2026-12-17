@@ -1,0 +1,32 @@
+[hotkeys]
+launcher = "cmd+space"
+clipboard = "ctrl+shift+c"
+snippets = "ctrl+shift+e"
+
+[hotkeys.window]
+left = "cmd+opt+left"
+right = "cmd+opt+right"
+up = "cmd+opt+up"
+down = "cmd+opt+down"
+maximize = "cmd+opt+m"
+next_display = "cmd+opt+n"
+
+[launcher]
+max_results = 8
+input_source = "net.mtgto.inputmethod.macSKK.ascii"
+position = "top"
+hide_from_capture = true
+
+[applications]
+directories = ["/Applications", "/System/Applications", "/System/Library/CoreServices/Applications", "~/Applications"]
+excluded_directories = ["~/Applications/Chrome Apps.localized"]
+
+[clipboard]
+max_items = 200
+disabled_applications = ["com.apple.keychainaccess", "com.apple.Passwords"]
+
+[python]
+path = "/usr/bin/python3"
+
+[github]
+interval = 60

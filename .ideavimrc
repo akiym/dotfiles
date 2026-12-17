@@ -1,0 +1,49 @@
+set ignorecase
+set smartcase
+set hlsearch
+set clipboard=unnamed
+inoremap <BS> <Del>
+unmap <C-t>
+
+let mapleader = "\<Space>"
+
+vmap s :action StringManipulation.Sort<CR>
+vmap t :action StringManipulation.AlignToColumns<CR>
+
+nnoremap gh :action Vcs.ShowHistoryForBlock<CR>
+vnoremap gh :action Vcs.ShowHistoryForBlock<CR>
+
+nmap gi <Action>(Jumper.GoToConcreteImplementation)
+nnoremap gcc :action gloss.AddMemoWithType<CR>
+vnoremap gcc :action gloss.AddMemoWithType<CR>
+nnoremap gce :action gloss.EditMemo<CR>
+nnoremap gca :action gloss.MemoActions<CR>
+nnoremap gcr :action gloss.ReplyToMemo<CR>
+
+nmap gL viw<Action>(FindInPath)<esc>
+
+nnoremap <leader>s <C-w>s
+nnoremap <leader>v <C-w>v
+
+nnoremap <leader>h <C-W>h
+nnoremap <leader>j <C-W>j
+nnoremap <leader>k <C-W>k
+nnoremap <leader>l <C-W>l
+
+" https://youtrack.jetbrains.com/issue/VIM-765
+set dialogescape=off
+set nooneline
+set ideavimsupport=
+
+set NERDTree
+nnoremap <C-t> :NERDTreeFocus<CR>
+
+set VimEverywhere
+nmap <leader>e <Action>(ActivateProjectToolWindow)
+nmap <leader>fe <Action>(SelectInProjectView)
+
+set anyobject
+set matchit
+set surround
+set textobj-indent
+set switch

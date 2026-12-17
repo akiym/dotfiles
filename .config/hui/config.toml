@@ -1,0 +1,21 @@
+[keys]
+# tmux
+prefix = "ctrl+t"
+split_vertical = "prefix+%"
+split_horizontal = "prefix+\""
+rename_tab = "prefix+comma"
+previous_agent = "prefix+shift+k"
+next_agent = "prefix+shift+j"
+
+# Open Claude log
+[[keys.command]]
+key = "prefix+shift+l"
+command = "open \"ccv://open?path=${HUI_ACTIVE_PANE_CWD}&latest=1\""
+
+[sound]
+enabled = true
+path = "/System/Library/Sounds/Blow.aiff"
+blocked_path = "/System/Library/Sounds/Submarine.aiff"
+
+[sidepulse]
+enabled = true

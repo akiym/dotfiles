@@ -1,0 +1,3 @@
+set memmove
+set columns=16
+set history=100

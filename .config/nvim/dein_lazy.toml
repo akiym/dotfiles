@@ -1,0 +1,27 @@
+#[[plugins]]
+#repo = 'vim-perl/vim-perl'
+#on_ft = ['perl']
+#
+#[[plugins]]
+#repo = 'c9s/perlomni.vim'
+#on_ft = ['perl']
+#
+#[[plugins]]
+#repo = 'motemen/xslate-vim'
+#on_ft = ['xslate']
+#
+#[[plugins]]
+#repo = 'fatih/vim-go'
+#on_ft = ['go']
+#
+#[[plugins]]
+#repo = 'davidhalter/jedi-vim'
+#on_ft = ['python']
+#
+#[[plugins]]
+#repo = 'lambdalisue/unite-grep-vcs'
+#on_source = ['unite.vim']
+
+[[plugins]]
+repo = 'Shougo/neomru.vim'
+on_source = ['unite.vim']
