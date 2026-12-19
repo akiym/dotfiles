@@ -1,0 +1,8 @@
+{
+  "plugins": {
+    "vim-hybrid-material": {
+      "rev": "ad031275c63a05b6acb6014a2401d8719a290bd4",
+      "src": "https://github.com/kristijanhusak/vim-hybrid-material"
+    }
+  }
+}
